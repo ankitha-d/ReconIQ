@@ -1,4 +1,9 @@
 # ReconIQ
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://reconiq-4atzqhjgnyuhfxse8nc7lv.streamlit.app/)
+
+**[Live interactive demo](https://reconiq-4atzqhjgnyuhfxse8nc7lv.streamlit.app/)**
+
 Financial reconciliation and risk analytics MVP. Built for portfolio demonstration and customer discovery.
 
 ## Run locally
